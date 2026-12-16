@@ -1,0 +1,10 @@
+# Generated hardware handoff and Vitis workspaces
+TDCsystem.xsa
+ws/
+workspace/
+
+# Tool logs and local run output
+*.log
+*.jou
+*_out.txt
+*_stdout.txt
